@@ -110,5 +110,9 @@ and taking the offset most pieces agree on:
 The high-score file is the one file that sits in memory exactly as the
 disk holds it, which is why it can be read out of the snapshot directly.
 The picture and the notes were loaded and then written over by the game,
-so they survive nowhere in play: `media.json` lists them and leaves them
-open.
+so they survive nowhere in play.
+
+`SOLOMON'S K. PIC` is nevertheless a picture and not a mystery: started on
+its own it draws a multicolour bitmap of the title art, the Probe logo and
+1987, then stops (`reference/disk-picture.png`). The boot path never asks
+for it, so what the original release drew it for is still open.

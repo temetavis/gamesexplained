@@ -37,8 +37,9 @@ explained), which is where a deliberate Bronze run stops.
   model is not in `kit/models.json`, so the 32 comments the listing
   carries are unchecked; `kit/CHECKING.md` says what the maintainers do
   about that, and `game.json`'s `accuracy` stays empty until it is done.
-- `media.json` has four items, all `open`: the picture, the notes, the
-  main packed file and the high-score saver. Answer each.
+- `media.json` lists all four items and every one is answered (the game as
+  a packed part, the picture and the notes as data, the high-score file as
+  saved), so a Silver run starts from a closed ledger.
 - The `manual` link in `game.json` is empty: no scanned manual was found
   for this conversion.
 

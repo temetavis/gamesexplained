@@ -79,6 +79,11 @@ state. Everything else is open, and `features.md` lists it as such.
   the spaces. `panel_draw` `$187D` draws it.
 - `panel_animation` `$1FF3` runs every fourth frame and writes a value it
   keeps adding `$11` to into the panel cells around `$43B2`.
+- The disk carries a standalone picture, `SOLOMON'S K. PIC`: a multicolour
+  bitmap of the title art, the Probe logo and the year 1987. Run on its
+  own it draws that picture and stops. The game's boot path never shows
+  it, so what the original release did with it cannot be settled from this
+  image; `reference/disk-picture.png` is what it draws.
 
 ## Mechanics
 
