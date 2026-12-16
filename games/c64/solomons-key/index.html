@@ -1,0 +1,99 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#23262d; --paper:#e9e7e1; --surface:#ffffff; --surface-2:#f1efea; --line:#d5d3cc; --line-soft:#e0ded8;
+  --ink:#2f3136; --ink-soft:#55585f; --ink-mute:#80838a;
+  --link:#1f5fa8; --link-hover:#154480; --accent:#1f5fa8;
+  --amber:#c25a00; --cyan:#1f5fa8; --coral:#d04a3a; --green:#2a8a4a; --violet:#4a5bd6; --hl:#fff0c2;
+  --chip:#2f3136; --chip-ink:#ffffff;
+  --c64blue:#40318d; --c64grey:#686868;
+  --fd:'Lato',system-ui,sans-serif; --fb:'Lato',system-ui,sans-serif; --fm:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --col:1080px; --gx:68px; --fs:17px; --lh:1.6; --hw:900; --h1:46px; --h2:26px; --sy:48px; --pp:26px; --r:10px;
+  --plate-shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
+}
+*{box-sizing:border-box}
+html{background:var(--bg);min-height:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--fb);font-size:var(--fs);line-height:var(--lh);max-width:var(--col);margin:0 auto;min-height:100vh;padding:0 0 4rem}
+h1,h2,h3{font-weight:var(--hw);letter-spacing:-.01em;text-wrap:balance;color:var(--ink);margin:0}
+.wrap{padding:0 var(--gx)}
+.hero{padding:48px var(--gx) 8px;text-align:left}
+.eyebrow{font-family:var(--fm);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 10px}
+.hero h1{font-size:var(--h1);line-height:1.15;letter-spacing:-.02em;margin:0 0 14px}
+.hero .sub{margin:0 0 .6em;color:var(--ink-soft)}
+section{padding:var(--sy) 0 24px}
+section:last-of-type{border-bottom:none}
+.fig{font-family:var(--fm);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute);margin:0 0 10px}
+h2.t{font-size:var(--h2);margin-bottom:12px}
+.lede{color:var(--ink-soft);margin:0 0 30px}
+.plate{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:var(--pp);box-shadow:var(--plate-shadow)}
+:where(section > .plate,section > :has(> .plate:last-child)) + :is(p,ul,ol,dl,table,figure,details,pre,blockquote,div,form){margin-top:22px}
+.cap{font-size:14px;color:var(--ink-mute);margin-top:14px;line-height:1.55}
+.cap b{color:var(--ink);font-weight:700}
+code{font-family:var(--fm);font-size:.82em;background:var(--chip);color:var(--chip-ink);border-radius:4px;padding:2px 6px;overflow-wrap:break-word;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.sk-shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+.sk-shots figure{margin:0}
+.sk-shots img{display:block;width:100%;height:auto;image-rendering:pixelated}
+.sk-shots .cap{margin:8px 0 0}
+.sk-band{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:22px;align-items:start}
+.sk-band ul{margin:12px 0 0;padding-left:1.2em}
+.sk-band li{margin:6px 0}
+.sk-note{font-size:14px;color:var(--ink-mute);margin-top:14px}
+@media(max-width:650px){.sk-shots,.sk-band{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!-- tabs -->
+<header class="hero">
+  <p class="eyebrow">{{year}} · {{publisher}}</p>
+  <h1>{{title}}</h1>
+  <p class="sub">Tecmo's single-screen puzzler reached the Commodore 64 through Probe Software, and the port spends its whole frame in four slices of raster time to put more sprites on screen than the video chip has.</p>
+</header>
+<main class="wrap">
+<section id="game">
+  <p class="fig">01 · The game</p>
+  <h2 class="t">A room, a key, and a floor you can build</h2>
+  <p class="lede">Dana, a sorcerer, has to cross each room of King Solomon's mines, take the key and leave through the door before a bonus clock reaches zero. Everything that makes it hard is what Dana can do to the floor.</p>
+  <div class="plate sk-shots">
+    <figure><img src="reference/title-screen.png" alt="The title screen: SOLOMON'S KEY on a scroll, with the Tecmo and Probe copyright lines"><figcaption class="cap">The title screen names both companies: Tecmo's 1986 original and Probe's 1987 conversion.</figcaption></figure>
+    <figure><img src="reference/play-round-1.png" alt="Round one: orange blocks, ladders, monsters and Dana at the top left"><figcaption class="cap">Round one. The panel above the room counts the player's score and the bonus clock; the key-shaped marks at the bottom left are lives.</figcaption></figure>
+  </div>
+  <p>Fire makes an orange block appear next to Dana, and fire again takes it away. That one action is the game: it builds stairs, closes a gap, drops onto a monster, and uncovers the items that were hidden behind the scenery. Monsters roam the room and any touch kills, so a run ends by misjudging a step, not by losing a fight.</p>
+  <p>This page is the first pass over the Commodore 64 conversion's own code. What follows is what the disk is, what the interrupt does, and what has been traced so far. The full explanation of the rooms, the monsters and the level editor is not written yet; the <a href="source.html">Source code tab</a> holds the disassembly with the names and comments the pass has added.</p>
+  <p class="cap">Sources · <a href="https://www.c64-wiki.com/wiki/Solomon%27s_Key">Solomon's Key at C64-Wiki</a> and <a href="https://en.wikipedia.org/wiki/Solomon%27s_Key">the game's history at Wikipedia</a>.</p>
+</section>
+<section id="code">
+  <p class="fig">02 · The code</p>
+  <h2 class="t">Four bands of raster time</h2>
+  <p>The video chip can move eight sprites and no more. Solomon's Key needs more than eight things moving in a room, so it changes which eight are on screen while the frame is still being drawn: the interrupt rewrites the sprite registers three times down the screen, and once more as the picture ends.</p>
+  <div class="plate sk-band">
+    <div>
+      <p>The handler at <code>$1569</code> gets one interrupt per band and returns at the end of each. It saves the registers, looks up a band entry from a table, loads that band's eight sprites from four parallel tables into the video chip, and sets the raster line where it wants to be interrupted next.</p>
+      <ul>
+        <li>Band 0 at line 94, band 1 at 148, band 2 at 202.</li>
+        <li>The fourth band carries the work that has to happen once a frame: the music, the panel and the frame counter.</li>
+        <li>A band record is 34 bytes: eight X positions, eight Y positions, eight sprite pointers, eight colours, then the two bytes that decide how many sprites are on and which of them use the top half of the X range.</li>
+      </ul>
+    </div>
+    <figure style="margin:0">
+      <img src="reference/play-round-1-moving.png" alt="Dana mid-room, with monsters and blocks around her" style="display:block;width:100%;height:auto;image-rendering:pixelated">
+      <figcaption class="cap">Every moving thing in this room is a sprite, and there are more of them than the chip can show at once.</figcaption>
+    </figure>
+  </div>
+  <p>The conversion runs with the KERNAL banked out, so the piece of memory that normally holds the operating system belongs to the game, and the machine's own interrupt never runs: the hardware vector points straight at <code>$1569</code>. The NMI, by contrast, points at a single <code>RTI</code> at <code>$1388</code>, which is as close as the game comes to saying it does not want one.</p>
+  <p class="cap">Sources · the interrupt handler and the sprite band loader, read from the snapshot described in <code>orientation.md</code>; the register census in <code>facts.md</code>.</p>
+</section>
+<section id="version">
+  <p class="fig">03 · This copy</p>
+  <h2 class="t">A Nostalgia release, with the trainers off</h2>
+  <p>The image analysed here is the Nostalgia group's <i>+4HI</i> release. Its intro, its five-option trainer menu and a disk high-score saver are the group's work; everything else is Probe's. Every trainer option was left set to <code>N</code>, so the code that ran is the game's own.</p>
+  <div class="plate sk-shots">
+    <figure><img src="reference/cracktro.png" alt="The Nostalgia cracktro screen"><figcaption class="cap">The Nostalgia intro, before the trainer menu.</figcaption></figure>
+    <figure><img src="reference/trainer-menu.png" alt="The trainer menu, listing F1 to F8 options, all off"><figcaption class="cap">The trainer's menu. Its note says the game already had a level editor, reachable by typing a password into the score table.</figcaption></figure>
+  </div>
+  <p>The trainer moved "commit suicide" onto the C= key, which the C64-Wiki page notes costs this version its fireball control: the key that throws a fireball in the original now ends the run instead. Whether the fireball code survives elsewhere in the image is open.</p>
+  <p class="cap">Sources · the disk's own directory and boot sequence, and <a href="https://www.c64-wiki.com/wiki/Solomon%27s_Key">C64-Wiki's notes on this release</a>.</p>
+</section>
+</main>
+<footer style="margin:16px 0 0;padding:22px var(--gx) 0;border-top:1px solid #e0ded8;font-family:'IBM Plex Mono',ui-monospace,Menlo,monospace;font-size:12px;color:#80838a"><a href="https://github.com/gamesexplained/gamesexplained" style="color:#1f5fa8;text-decoration:none">GitHub</a> · <a href="https://discord.gg/3V9GWyRDWV" style="color:#1f5fa8;text-decoration:none">Discord</a><br>© Games Explained contributors. Write-ups, facts and symbol maps are available under <a href="https://creativecommons.org/licenses/by-sa/4.0/" style="color:#1f5fa8;text-decoration:none">CC BY-SA 4.0</a>; code under <a href="https://opensource.org/licenses/MIT" style="color:#1f5fa8;text-decoration:none">MIT</a></footer>

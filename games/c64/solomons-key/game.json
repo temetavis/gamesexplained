@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "platform": "c64",
+  "slug": "solomons-key",
+  "title": "Solomon's Key",
+  "year": 1987,
+  "publisher": "U.S. Gold",
+  "developer": "Probe Software Ltd.",
+  "title_image": "reference/title-screen.png",
+  "build": "Nostalgia +4HI release, SOLOMON.D64, 683 sectors, SHA-256 1e9899221dfe7e6a7e40fe70b77f9c5af9b24e2cbb82f0d0ddf0aa712729a899",
+  "tier": "bronze",
+  "coverage_percent": 6.6,
+  "copy": "agent-draft",
+  "steward": "",
+  "credits": [
+    { "by": "Michitaka Tsuruta", "role": "design of the 1986 Tecmo original" },
+    { "by": "Probe Software Ltd.", "role": "Commodore 64 conversion" },
+    { "by": "David Whittaker", "role": "music" },
+    { "by": "U.S. Gold", "role": "publisher of the home computer versions" }
+  ],
+  "tools": {
+    "emulator": "VICE with vice-mcp, release v4.0.0 (v4.0.0-linux-x86_64-gui.zip), 57 of 57 checks passed",
+    "disassembler": "regenerator2000 0.9.20",
+    "host": "Ubuntu 26.04.1 LTS x86_64, Rust 1.9x toolchain in tools/, Python 3.14.4, Node 22.22.1",
+    "agent": "Mistral Vibe (session did not name its model; the contributor reported DeepSeek V4.1 Flash, Mistral hosted)"
+  },
+  "model": "DeepSeek V4.1 Flash (Mistral hosted)",
+  "step_models": {},
+  "accuracy": [],
+  "kit_version": "0.0.391",
+  "created": "2026-12-16",
+  "video": {
+    "screen": "",
+    "charset": ""
+  },
+  "coverage": {
+    "exclude": [],
+    "extra": [],
+    "include": []
+  },
+  "io": [],
+  "regions": [],
+  "links": {
+    "wiki": {
+      "title": "Solomon's Key – C64-Wiki",
+      "url": "https://www.c64-wiki.com/wiki/Solomon%27s_Key"
+    },
+    "manual": {
+      "title": "",
+      "url": ""
+    }
+  }
+}

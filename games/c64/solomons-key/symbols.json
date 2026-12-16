@@ -1,0 +1,6393 @@
+{
+ "schema": 1,
+ "platform": "c64",
+ "game": "solomons-key",
+ "build": "",
+ "source": "regenerator2000 live",
+ "regions": {
+  "exclude": [
+   [
+    256,
+    511,
+    "stack"
+   ],
+   [
+    53248,
+    57343,
+    "I/O and colour RAM"
+   ]
+  ],
+  "extra": [],
+  "edges": [
+   0,
+   256,
+   512,
+   1024,
+   2048,
+   4096,
+   16384,
+   32768,
+   40960,
+   49152,
+   53248,
+   57344
+  ]
+ },
+ "blocks": [
+  {
+   "start": 0,
+   "end": 29,
+   "type": "Code"
+  },
+  {
+   "start": 30,
+   "end": 99,
+   "type": "Undefined"
+  },
+  {
+   "start": 100,
+   "end": 111,
+   "type": "Code"
+  },
+  {
+   "start": 112,
+   "end": 2063,
+   "type": "Undefined"
+  },
+  {
+   "start": 2064,
+   "end": 2265,
+   "type": "Code"
+  },
+  {
+   "start": 2266,
+   "end": 2361,
+   "type": "Undefined"
+  },
+  {
+   "start": 2362,
+   "end": 2594,
+   "type": "Code"
+  },
+  {
+   "start": 2595,
+   "end": 2602,
+   "type": "Undefined"
+  },
+  {
+   "start": 2603,
+   "end": 2660,
+   "type": "PETSCII Text"
+  },
+  {
+   "start": 2661,
+   "end": 2733,
+   "type": "Code"
+  },
+  {
+   "start": 2734,
+   "end": 2737,
+   "type": "Undefined"
+  },
+  {
+   "start": 2738,
+   "end": 2759,
+   "type": "PETSCII Text"
+  },
+  {
+   "start": 2760,
+   "end": 2765,
+   "type": "Undefined"
+  },
+  {
+   "start": 2766,
+   "end": 2988,
+   "type": "Code"
+  },
+  {
+   "start": 2989,
+   "end": 3419,
+   "type": "Undefined"
+  },
+  {
+   "start": 3420,
+   "end": 3441,
+   "type": "Code"
+  },
+  {
+   "start": 3442,
+   "end": 3451,
+   "type": "Undefined"
+  },
+  {
+   "start": 3452,
+   "end": 3527,
+   "type": "Code"
+  },
+  {
+   "start": 3528,
+   "end": 3956,
+   "type": "Undefined"
+  },
+  {
+   "start": 3957,
+   "end": 4146,
+   "type": "Code"
+  },
+  {
+   "start": 4147,
+   "end": 4148,
+   "type": "Byte"
+  },
+  {
+   "start": 4149,
+   "end": 4263,
+   "type": "Code"
+  },
+  {
+   "start": 4264,
+   "end": 4304,
+   "type": "Undefined"
+  },
+  {
+   "start": 4305,
+   "end": 4408,
+   "type": "Code"
+  },
+  {
+   "start": 4409,
+   "end": 4428,
+   "type": "Undefined"
+  },
+  {
+   "start": 4429,
+   "end": 4579,
+   "type": "Code"
+  },
+  {
+   "start": 4580,
+   "end": 4660,
+   "type": "Undefined"
+  },
+  {
+   "start": 4661,
+   "end": 4707,
+   "type": "Code"
+  },
+  {
+   "start": 4708,
+   "end": 4717,
+   "type": "PETSCII Text"
+  },
+  {
+   "start": 4718,
+   "end": 5012,
+   "type": "Code"
+  },
+  {
+   "start": 5013,
+   "end": 5059,
+   "type": "Undefined"
+  },
+  {
+   "start": 5060,
+   "end": 5121,
+   "type": "Code"
+  },
+  {
+   "start": 5122,
+   "end": 5303,
+   "type": "Undefined"
+  },
+  {
+   "start": 5304,
+   "end": 5375,
+   "type": "Code"
+  },
+  {
+   "start": 5376,
+   "end": 5423,
+   "type": "Undefined"
+  },
+  {
+   "start": 5424,
+   "end": 5519,
+   "type": "Code"
+  },
+  {
+   "start": 5520,
+   "end": 5527,
+   "type": "Undefined"
+  },
+  {
+   "start": 5528,
+   "end": 6127,
+   "type": "Code"
+  },
+  {
+   "start": 6128,
+   "end": 6168,
+   "type": "Undefined"
+  },
+  {
+   "start": 6169,
+   "end": 6187,
+   "type": "Code"
+  },
+  {
+   "start": 6188,
+   "end": 6218,
+   "type": "Undefined"
+  },
+  {
+   "start": 6219,
+   "end": 6268,
+   "type": "Screencode Text"
+  },
+  {
+   "start": 6269,
+   "end": 6582,
+   "type": "Code"
+  },
+  {
+   "start": 6583,
+   "end": 6606,
+   "type": "Undefined"
+  },
+  {
+   "start": 6607,
+   "end": 6630,
+   "type": "Code"
+  },
+  {
+   "start": 6631,
+   "end": 6638,
+   "type": "Undefined"
+  },
+  {
+   "start": 6639,
+   "end": 6920,
+   "type": "Code"
+  },
+  {
+   "start": 6921,
+   "end": 7014,
+   "type": "Undefined"
+  },
+  {
+   "start": 7015,
+   "end": 7374,
+   "type": "Code"
+  },
+  {
+   "start": 7375,
+   "end": 7502,
+   "type": "Undefined"
+  },
+  {
+   "start": 7503,
+   "end": 7503,
+   "type": "Code"
+  },
+  {
+   "start": 7504,
+   "end": 7934,
+   "type": "Undefined"
+  },
+  {
+   "start": 7935,
+   "end": 8022,
+   "type": "Code"
+  },
+  {
+   "start": 8023,
+   "end": 8052,
+   "type": "Undefined"
+  },
+  {
+   "start": 8053,
+   "end": 8059,
+   "type": "Code"
+  },
+  {
+   "start": 8060,
+   "end": 8064,
+   "type": "Undefined"
+  },
+  {
+   "start": 8065,
+   "end": 8162,
+   "type": "Code"
+  },
+  {
+   "start": 8163,
+   "end": 8178,
+   "type": "Undefined"
+  },
+  {
+   "start": 8179,
+   "end": 8259,
+   "type": "Code"
+  },
+  {
+   "start": 8260,
+   "end": 8367,
+   "type": "Undefined"
+  },
+  {
+   "start": 8368,
+   "end": 8573,
+   "type": "Code"
+  },
+  {
+   "start": 8574,
+   "end": 8653,
+   "type": "Undefined"
+  },
+  {
+   "start": 8654,
+   "end": 8868,
+   "type": "Code"
+  },
+  {
+   "start": 8869,
+   "end": 8877,
+   "type": "PETSCII Text"
+  },
+  {
+   "start": 8878,
+   "end": 8990,
+   "type": "Code"
+  },
+  {
+   "start": 8991,
+   "end": 8998,
+   "type": "Undefined"
+  },
+  {
+   "start": 8999,
+   "end": 9107,
+   "type": "Code"
+  },
+  {
+   "start": 9108,
+   "end": 10495,
+   "type": "Undefined"
+  },
+  {
+   "start": 10496,
+   "end": 10534,
+   "type": "Code"
+  },
+  {
+   "start": 10535,
+   "end": 10574,
+   "type": "Undefined"
+  },
+  {
+   "start": 10575,
+   "end": 10592,
+   "type": "Code"
+  },
+  {
+   "start": 10593,
+   "end": 10796,
+   "type": "Undefined"
+  },
+  {
+   "start": 10797,
+   "end": 10972,
+   "type": "Code"
+  },
+  {
+   "start": 10973,
+   "end": 12170,
+   "type": "Undefined"
+  },
+  {
+   "start": 12171,
+   "end": 12188,
+   "type": "Code"
+  },
+  {
+   "start": 12189,
+   "end": 12206,
+   "type": "Undefined"
+  },
+  {
+   "start": 12207,
+   "end": 12597,
+   "type": "Code"
+  },
+  {
+   "start": 12598,
+   "end": 14043,
+   "type": "Undefined"
+  },
+  {
+   "start": 14044,
+   "end": 14062,
+   "type": "Code"
+  },
+  {
+   "start": 14063,
+   "end": 14078,
+   "type": "Undefined"
+  },
+  {
+   "start": 14079,
+   "end": 14421,
+   "type": "Code"
+  },
+  {
+   "start": 14422,
+   "end": 14433,
+   "type": "Undefined"
+  },
+  {
+   "start": 14434,
+   "end": 14602,
+   "type": "Code"
+  },
+  {
+   "start": 14603,
+   "end": 14606,
+   "type": "Undefined"
+  },
+  {
+   "start": 14607,
+   "end": 14922,
+   "type": "Code"
+  },
+  {
+   "start": 14923,
+   "end": 14930,
+   "type": "Undefined"
+  },
+  {
+   "start": 14931,
+   "end": 15174,
+   "type": "Code"
+  },
+  {
+   "start": 15175,
+   "end": 15215,
+   "type": "Undefined"
+  },
+  {
+   "start": 15216,
+   "end": 15327,
+   "type": "Code"
+  },
+  {
+   "start": 15328,
+   "end": 15362,
+   "type": "Undefined"
+  },
+  {
+   "start": 15363,
+   "end": 15486,
+   "type": "Code"
+  },
+  {
+   "start": 15487,
+   "end": 15535,
+   "type": "Undefined"
+  },
+  {
+   "start": 15536,
+   "end": 15682,
+   "type": "Code"
+  },
+  {
+   "start": 15683,
+   "end": 15785,
+   "type": "Undefined"
+  },
+  {
+   "start": 15786,
+   "end": 15881,
+   "type": "Code"
+  },
+  {
+   "start": 15882,
+   "end": 15937,
+   "type": "Undefined"
+  },
+  {
+   "start": 15938,
+   "end": 16004,
+   "type": "Code"
+  },
+  {
+   "start": 16005,
+   "end": 16068,
+   "type": "Undefined"
+  },
+  {
+   "start": 16069,
+   "end": 16069,
+   "type": "Byte"
+  },
+  {
+   "start": 16070,
+   "end": 16154,
+   "type": "Undefined"
+  },
+  {
+   "start": 16155,
+   "end": 16236,
+   "type": "Code"
+  },
+  {
+   "start": 16237,
+   "end": 32575,
+   "type": "Undefined"
+  },
+  {
+   "start": 32576,
+   "end": 32672,
+   "type": "Code"
+  },
+  {
+   "start": 32673,
+   "end": 32679,
+   "type": "Byte"
+  },
+  {
+   "start": 32680,
+   "end": 32698,
+   "type": "Code"
+  },
+  {
+   "start": 32699,
+   "end": 49151,
+   "type": "Undefined"
+  },
+  {
+   "start": 49152,
+   "end": 49347,
+   "type": "Code"
+  },
+  {
+   "start": 49348,
+   "end": 49460,
+   "type": "Undefined"
+  },
+  {
+   "start": 49461,
+   "end": 49747,
+   "type": "Code"
+  },
+  {
+   "start": 49748,
+   "end": 49825,
+   "type": "Undefined"
+  },
+  {
+   "start": 49826,
+   "end": 49910,
+   "type": "Code"
+  },
+  {
+   "start": 49911,
+   "end": 49938,
+   "type": "Undefined"
+  },
+  {
+   "start": 49939,
+   "end": 50707,
+   "type": "Code"
+  },
+  {
+   "start": 50708,
+   "end": 51831,
+   "type": "Undefined"
+  },
+  {
+   "start": 51832,
+   "end": 52211,
+   "type": "Code"
+  },
+  {
+   "start": 52212,
+   "end": 52236,
+   "type": "Undefined"
+  },
+  {
+   "start": 52237,
+   "end": 52261,
+   "type": "Code"
+  },
+  {
+   "start": 52262,
+   "end": 57919,
+   "type": "Undefined"
+  },
+  {
+   "start": 57920,
+   "end": 57926,
+   "type": "Byte"
+  },
+  {
+   "start": 57927,
+   "end": 58302,
+   "type": "Undefined"
+  },
+  {
+   "start": 58303,
+   "end": 58303,
+   "type": "Code"
+  },
+  {
+   "start": 58304,
+   "end": 58450,
+   "type": "Undefined"
+  },
+  {
+   "start": 58451,
+   "end": 58485,
+   "type": "Code"
+  },
+  {
+   "start": 58486,
+   "end": 64930,
+   "type": "Undefined"
+  },
+  {
+   "start": 64931,
+   "end": 64936,
+   "type": "Code"
+  },
+  {
+   "start": 64937,
+   "end": 65465,
+   "type": "Undefined"
+  },
+  {
+   "start": 65466,
+   "end": 65535,
+   "type": "Code"
+  }
+ ],
+ "symbols": [
+  {
+   "address": 0,
+   "name": "cpu_port_ddr",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 1,
+   "name": "zpf_01",
+   "type": "ZeroPageField",
+   "kind": "auto"
+  },
+  {
+   "address": 2,
+   "name": "zpa_02",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 3,
+   "name": "zpa_03",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 4,
+   "name": "zpp_04",
+   "type": "ZeroPagePointer",
+   "kind": "auto"
+  },
+  {
+   "address": 5,
+   "name": "zpa_05",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 6,
+   "name": "zpa_06",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 7,
+   "name": "zpa_07",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 8,
+   "name": "zpa_08",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 9,
+   "name": "zpa_09",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 10,
+   "name": "zpa_0A",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 11,
+   "name": "zpa_0B",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 12,
+   "name": "zpa_0C",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 13,
+   "name": "zpa_0D",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 14,
+   "name": "zpa_0E",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 15,
+   "name": "zpa_0F",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 16,
+   "name": "zpa_10",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 17,
+   "name": "zpa_11",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 18,
+   "name": "irq_band_counter",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 19,
+   "name": "input_bits",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 20,
+   "name": "f_0014",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 21,
+   "name": "zpa_15",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 26,
+   "name": "zpa_1A",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 28,
+   "name": "zpa_1C",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 29,
+   "name": "zpa_1D",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 30,
+   "name": "zpa_1E",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 31,
+   "name": "zpa_1F",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 32,
+   "name": "zpa_20",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 33,
+   "name": "zpa_21",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 34,
+   "name": "zpa_22",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 35,
+   "name": "zpa_23",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 36,
+   "name": "zpa_24",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 37,
+   "name": "zpa_25",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 38,
+   "name": "zpa_26",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 39,
+   "name": "zpa_27",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 40,
+   "name": "zpa_28",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 41,
+   "name": "zpa_29",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 42,
+   "name": "zpa_2A",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 43,
+   "name": "zpa_2B",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 44,
+   "name": "zpa_2C",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 45,
+   "name": "input_previous",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 46,
+   "name": "zpa_2E",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 47,
+   "name": "frame_counter",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 48,
+   "name": "sprites_off_flag",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 49,
+   "name": "zpa_31",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 50,
+   "name": "zpa_32",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 51,
+   "name": "zpa_33",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52,
+   "name": "zpa_34",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 53,
+   "name": "zpa_35",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 54,
+   "name": "zpa_36",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 55,
+   "name": "zpa_37",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 56,
+   "name": "zpa_38",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 57,
+   "name": "zpf_39",
+   "type": "ZeroPageField",
+   "kind": "auto"
+  },
+  {
+   "address": 58,
+   "name": "zpa_3A",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 59,
+   "name": "zpa_3B",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 60,
+   "name": "f_003C",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 63,
+   "name": "zpa_3F",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 64,
+   "name": "zpa_40",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 65,
+   "name": "zpa_41",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 66,
+   "name": "zpf_42",
+   "type": "ZeroPageField",
+   "kind": "auto"
+  },
+  {
+   "address": 67,
+   "name": "zpf_43",
+   "type": "ZeroPageField",
+   "kind": "auto"
+  },
+  {
+   "address": 73,
+   "name": "zpa_49",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 74,
+   "name": "zpa_4A",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 75,
+   "name": "zpa_4B",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 76,
+   "name": "zpa_4C",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 78,
+   "name": "zpa_4E",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 79,
+   "name": "zpa_4F",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 80,
+   "name": "zpa_50",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 81,
+   "name": "zpa_51",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 82,
+   "name": "f_0052",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 83,
+   "name": "zpa_53",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 84,
+   "name": "zpa_54",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 85,
+   "name": "panel_anim_value",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 86,
+   "name": "zpa_56",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 87,
+   "name": "zpa_57",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 88,
+   "name": "zpa_58",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 89,
+   "name": "zpa_59",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 90,
+   "name": "zpa_5A",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 100,
+   "name": "b_64",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 117,
+   "name": "zpf_75",
+   "type": "ZeroPageField",
+   "kind": "auto"
+  },
+  {
+   "address": 118,
+   "name": "zpf_76",
+   "type": "ZeroPageField",
+   "kind": "auto"
+  },
+  {
+   "address": 119,
+   "name": "zpf_77",
+   "type": "ZeroPageField",
+   "kind": "auto"
+  },
+  {
+   "address": 128,
+   "name": "zpp_80",
+   "type": "ZeroPagePointer",
+   "kind": "auto"
+  },
+  {
+   "address": 157,
+   "name": "zpa_9D",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 201,
+   "name": "f_00C9",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 248,
+   "name": "zpa_F8",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 249,
+   "name": "zpa_F9",
+   "type": "ZeroPageAbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1024,
+   "name": "f_0400",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1040,
+   "name": "f_0410",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1056,
+   "name": "f_0420",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1072,
+   "name": "f_0430",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1088,
+   "name": "f_0440",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1104,
+   "name": "f_0450",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1120,
+   "name": "f_0460",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1136,
+   "name": "a_0470",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1152,
+   "name": "f_0480",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1168,
+   "name": "f_0490",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1184,
+   "name": "f_04A0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1200,
+   "name": "f_04B0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1216,
+   "name": "f_04C0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1232,
+   "name": "f_04D0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1248,
+   "name": "f_04E0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1264,
+   "name": "a_04F0",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1280,
+   "name": "f_0500",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1296,
+   "name": "f_0510",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1439,
+   "name": "f_059F",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1582,
+   "name": "f_062E",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1583,
+   "name": "f_062F",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1590,
+   "name": "f_0636",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1598,
+   "name": "f_063E",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1606,
+   "name": "f_0646",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1614,
+   "name": "a_064E",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1615,
+   "name": "a_064F",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1616,
+   "name": "f_0650",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1617,
+   "name": "f_0651",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1632,
+   "name": "f_0660",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1640,
+   "name": "f_0668",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1648,
+   "name": "a_0670",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1649,
+   "name": "a_0671",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1650,
+   "name": "f_0672",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1651,
+   "name": "f_0673",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1666,
+   "name": "f_0682",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1674,
+   "name": "f_068A",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1682,
+   "name": "a_0692",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1683,
+   "name": "a_0693",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1684,
+   "name": "f_0694",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1685,
+   "name": "f_0695",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1700,
+   "name": "f_06A4",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1708,
+   "name": "f_06AC",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1716,
+   "name": "a_06B4",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1717,
+   "name": "a_06B5",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 1718,
+   "name": "f_06B6",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 1731,
+   "name": "a_06C3",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 2064,
+   "name": "j_0810",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 2084,
+   "name": "j_0824",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 2099,
+   "name": "j_0833",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 2132,
+   "name": "b_0854",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2205,
+   "name": "b_089D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2208,
+   "name": "b_08A0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2220,
+   "name": "b_08AC",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2263,
+   "name": "b_08D7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2362,
+   "name": "s_093A",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2373,
+   "name": "s_0945",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2382,
+   "name": "s_094E",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2386,
+   "name": "b_0952",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2411,
+   "name": "s_096B",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2429,
+   "name": "b_097D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2433,
+   "name": "b_0981",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2451,
+   "name": "b_0993",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2481,
+   "name": "b_09B1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2487,
+   "name": "s_09B7",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2649,
+   "name": "s_0A59",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2682,
+   "name": "j_0A7A",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 2705,
+   "name": "b_0A91",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2733,
+   "name": "r_0AAD",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 2734,
+   "name": "f_0AAE",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 2736,
+   "name": "f_0AB0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 2766,
+   "name": "b_0ACE",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2776,
+   "name": "b_0AD8",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2779,
+   "name": "s_0ADB",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2810,
+   "name": "r_0AFA",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 2811,
+   "name": "s_0AFB",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2857,
+   "name": "r_0B29",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 2858,
+   "name": "s_0B2A",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2881,
+   "name": "s_0B41",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2887,
+   "name": "b_0B47",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2894,
+   "name": "b_0B4E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2897,
+   "name": "s_0B51",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 2950,
+   "name": "b_0B86",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 2977,
+   "name": "b_0BA1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 3388,
+   "name": "f_0D3C",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 3389,
+   "name": "f_0D3D",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 3396,
+   "name": "f_0D44",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 3397,
+   "name": "f_0D45",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 3415,
+   "name": "a_0D57",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 3417,
+   "name": "a_0D59",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 3420,
+   "name": "s_0D5C",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 3422,
+   "name": "b_0D5E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 3441,
+   "name": "r_0D71",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 3442,
+   "name": "f_0D72",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 3452,
+   "name": "s_0D7C",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 3486,
+   "name": "b_0D9E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 3513,
+   "name": "b_0DB9",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 3957,
+   "name": "s_0F75",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 3961,
+   "name": "b_0F79",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 3987,
+   "name": "r_0F93",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 3988,
+   "name": "s_0F94",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 3998,
+   "name": "b_0F9E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4021,
+   "name": "b_0FB5",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4035,
+   "name": "j_0FC3",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 4044,
+   "name": "b_0FCC",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4065,
+   "name": "b_0FE1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4075,
+   "name": "b_0FEB",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4089,
+   "name": "b_0FF9",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4100,
+   "name": "b_1004",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4109,
+   "name": "b_100D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4115,
+   "name": "s_1013",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4146,
+   "name": "r_1032",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 4149,
+   "name": "s_1035",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4172,
+   "name": "b_104C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4183,
+   "name": "b_1057",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4187,
+   "name": "b_105B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4197,
+   "name": "s_1065",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4217,
+   "name": "s_1079",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4237,
+   "name": "b_108D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4253,
+   "name": "b_109D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4264,
+   "name": "f_10A8",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 4303,
+   "name": "a_10CF",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 4305,
+   "name": "s_10D1",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4320,
+   "name": "r_10E0",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 4321,
+   "name": "b_10E1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4333,
+   "name": "s_10ED",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4337,
+   "name": "b_10F1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4343,
+   "name": "b_10F7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4370,
+   "name": "b_1112",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4383,
+   "name": "b_111F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4396,
+   "name": "b_112C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4408,
+   "name": "r_1138",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 4409,
+   "name": "f_1139",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 4410,
+   "name": "f_113A",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 4411,
+   "name": "f_113B",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 4412,
+   "name": "f_113C",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 4429,
+   "name": "s_114D",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4435,
+   "name": "b_1153",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4447,
+   "name": "r_115F",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 4448,
+   "name": "s_1160",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4459,
+   "name": "b_116B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4474,
+   "name": "r_117A",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 4475,
+   "name": "s_117B",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4477,
+   "name": "b_117D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4487,
+   "name": "b_1187",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4504,
+   "name": "s_1198",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4516,
+   "name": "s_11A4",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4528,
+   "name": "s_11B0",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4552,
+   "name": "b_11C8",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4565,
+   "name": "b_11D5",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4570,
+   "name": "b_11DA",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4579,
+   "name": "r_11E3",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 4589,
+   "name": "f_11ED",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 4625,
+   "name": "f_1211",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 4661,
+   "name": "s_1235",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4665,
+   "name": "b_1239",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4681,
+   "name": "s_1249",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4718,
+   "name": "s_126E",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4835,
+   "name": "b_12E3",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4855,
+   "name": "s_12F7",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4871,
+   "name": "s_1307",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4879,
+   "name": "j_130F",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 4887,
+   "name": "b_1317",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4915,
+   "name": "r_1333",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 4916,
+   "name": "s_1334",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4920,
+   "name": "b_1338",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4927,
+   "name": "s_133F",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 4929,
+   "name": "b_1341",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4931,
+   "name": "b_1343",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 4943,
+   "name": "s_134F",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5000,
+   "name": "nmi_stub",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 5001,
+   "name": "s_1389",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5003,
+   "name": "b_138B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5013,
+   "name": "f_1395",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 5060,
+   "name": "s_13C4",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5068,
+   "name": "s_13CC",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5076,
+   "name": "s_13D4",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5087,
+   "name": "s_13DF",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5092,
+   "name": "s_13E4",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5097,
+   "name": "s_13E9",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5102,
+   "name": "j_13EE",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 5106,
+   "name": "b_13F2",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5118,
+   "name": "b_13FE",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5122,
+   "name": "f_1402",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 5213,
+   "name": "f_145D",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 5304,
+   "name": "s_14B8",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5345,
+   "name": "b_14E1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5376,
+   "name": "f_1500",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 5412,
+   "name": "f_1524",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 5418,
+   "name": "f_152A",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 5424,
+   "name": "j_1530",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 5448,
+   "name": "b_1548",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5463,
+   "name": "b_1557",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5481,
+   "name": "irq_handler",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 5484,
+   "name": "irq_save_xy",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 5501,
+   "name": "irq_next_band",
+   "type": "Jump",
+   "kind": "user"
+  },
+  {
+   "address": 5520,
+   "name": "irq_vector_lo",
+   "type": "Field",
+   "kind": "user"
+  },
+  {
+   "address": 5524,
+   "name": "irq_vector_hi",
+   "type": "Field",
+   "kind": "user"
+  },
+  {
+   "address": 5528,
+   "name": "irq_band0",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 5541,
+   "name": "irq_band1",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 5554,
+   "name": "irq_band2",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 5567,
+   "name": "irq_band3",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 5591,
+   "name": "sprite_tables_clear",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 5625,
+   "name": "b_15F9",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5642,
+   "name": "b_160A",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5650,
+   "name": "b_1612",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5655,
+   "name": "r_1617",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 5656,
+   "name": "s_1618",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5666,
+   "name": "b_1622",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5673,
+   "name": "b_1629",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5680,
+   "name": "b_1630",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5687,
+   "name": "b_1637",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5694,
+   "name": "b_163E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5701,
+   "name": "b_1645",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5704,
+   "name": "s_1648",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5728,
+   "name": "b_1660",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5760,
+   "name": "s_1680",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5784,
+   "name": "b_1698",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5816,
+   "name": "s_16B8",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5840,
+   "name": "b_16D0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5872,
+   "name": "s_16F0",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 5896,
+   "name": "b_1708",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 5928,
+   "name": "j_1728",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 5941,
+   "name": "r_1735",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 5942,
+   "name": "j_1736",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 5961,
+   "name": "r_1749",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 5962,
+   "name": "j_174A",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 5975,
+   "name": "r_1757",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 5976,
+   "name": "j_1758",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 5995,
+   "name": "r_176B",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 5996,
+   "name": "j_176C",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 6009,
+   "name": "r_1779",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 6010,
+   "name": "j_177A",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 6029,
+   "name": "r_178D",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 6030,
+   "name": "j_178E",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 6043,
+   "name": "r_179B",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 6044,
+   "name": "s_179C",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6046,
+   "name": "b_179E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6052,
+   "name": "r_17A4",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 6053,
+   "name": "s_17A5",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6055,
+   "name": "b_17A7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6063,
+   "name": "r_17AF",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 6064,
+   "name": "load_sprite_band",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 6078,
+   "name": "b_17BE",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6109,
+   "name": "screen_setup",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 6169,
+   "name": "s_1819",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6219,
+   "name": "panel_template",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 6269,
+   "name": "panel_draw",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 6298,
+   "name": "b_189A",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6312,
+   "name": "b_18A8",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6317,
+   "name": "s_18AD",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6352,
+   "name": "b_18D0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6384,
+   "name": "b_18F0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6389,
+   "name": "s_18F5",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6426,
+   "name": "b_191A",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6444,
+   "name": "b_192C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6449,
+   "name": "s_1931",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6482,
+   "name": "b_1952",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6500,
+   "name": "b_1964",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6503,
+   "name": "s_1967",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6511,
+   "name": "b_196F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6519,
+   "name": "b_1977",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6527,
+   "name": "b_197F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6530,
+   "name": "read_controls",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 6559,
+   "name": "read_extra_keys",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 6561,
+   "name": "b_19A1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6579,
+   "name": "b_19B3",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6583,
+   "name": "f_19B7",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 6591,
+   "name": "f_19BF",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 6599,
+   "name": "f_19C7",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 6607,
+   "name": "s_19CF",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6609,
+   "name": "scan_keyboard",
+   "type": "Branch",
+   "kind": "user"
+  },
+  {
+   "address": 6615,
+   "name": "b_19D7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6631,
+   "name": "f_19E7",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 6639,
+   "name": "s_19EF",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6643,
+   "name": "b_19F3",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6671,
+   "name": "add_table_byte_to_x",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 6678,
+   "name": "s_1A16",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6708,
+   "name": "s_1A34",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6711,
+   "name": "s_1A37",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6719,
+   "name": "b_1A3F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6765,
+   "name": "s_1A6D",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6767,
+   "name": "b_1A6F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6781,
+   "name": "s_1A7D",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6789,
+   "name": "b_1A85",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6811,
+   "name": "b_1A9B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6822,
+   "name": "b_1AA6",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6842,
+   "name": "b_1ABA",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6852,
+   "name": "s_1AC4",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 6878,
+   "name": "b_1ADE",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 6939,
+   "name": "a_1B1B",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 6941,
+   "name": "a_1B1D",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 6943,
+   "name": "f_1B1F",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 6979,
+   "name": "f_1B43",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 7015,
+   "name": "s_1B67",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7017,
+   "name": "b_1B69",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7026,
+   "name": "s_1B72",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7028,
+   "name": "b_1B74",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7036,
+   "name": "b_1B7C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7042,
+   "name": "s_1B82",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7045,
+   "name": "s_1B85",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7056,
+   "name": "b_1B90",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7086,
+   "name": "b_1BAE",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7105,
+   "name": "b_1BC1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7133,
+   "name": "b_1BDD",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7148,
+   "name": "r_1BEC",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 7149,
+   "name": "s_1BED",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7163,
+   "name": "s_1BFB",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7177,
+   "name": "s_1C09",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7191,
+   "name": "s_1C17",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7205,
+   "name": "s_1C25",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7219,
+   "name": "s_1C33",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7227,
+   "name": "j_1C3B",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 7247,
+   "name": "s_1C4F",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7262,
+   "name": "s_1C5E",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7277,
+   "name": "j_1C6D",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 7313,
+   "name": "b_1C91",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7318,
+   "name": "j_1C96",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 7334,
+   "name": "b_1CA6",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7341,
+   "name": "b_1CAD",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7344,
+   "name": "s_1CB0",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7360,
+   "name": "b_1CC0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7373,
+   "name": "a_1CCD",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 7374,
+   "name": "a_1CCE",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 7375,
+   "name": "f_1CCF",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 7439,
+   "name": "f_1D0F",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 7503,
+   "name": "r_1D4F",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 7935,
+   "name": "s_1EFF",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7937,
+   "name": "b_1F01",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7946,
+   "name": "s_1F0A",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7948,
+   "name": "b_1F0C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7960,
+   "name": "b_1F18",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7966,
+   "name": "s_1F1E",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 7968,
+   "name": "b_1F20",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 7992,
+   "name": "r_1F38",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 7993,
+   "name": "j_1F39",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 7997,
+   "name": "b_1F3D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8023,
+   "name": "f_1F57",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8053,
+   "name": "s_1F75",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8062,
+   "name": "f_1F7E",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8063,
+   "name": "a_1F7F",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 8064,
+   "name": "a_1F80",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 8065,
+   "name": "s_1F81",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8080,
+   "name": "s_1F90",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8092,
+   "name": "b_1F9C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8098,
+   "name": "b_1FA2",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8113,
+   "name": "b_1FB1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8132,
+   "name": "r_1FC4",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 8133,
+   "name": "s_1FC5",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8154,
+   "name": "b_1FDA",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8161,
+   "name": "f_1FE1",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8162,
+   "name": "f_1FE2",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8179,
+   "name": "panel_animation",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 8204,
+   "name": "b_200C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8236,
+   "name": "r_202C",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 8237,
+   "name": "s_202D",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8260,
+   "name": "f_2044",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8296,
+   "name": "f_2068",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8332,
+   "name": "f_208C",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8368,
+   "name": "s_20B0",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8383,
+   "name": "s_20BF",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8396,
+   "name": "s_20CC",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8434,
+   "name": "b_20F2",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8439,
+   "name": "s_20F7",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8451,
+   "name": "b_2103",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8461,
+   "name": "j_210D",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 8483,
+   "name": "s_2123",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8498,
+   "name": "b_2132",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8511,
+   "name": "r_213F",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 8512,
+   "name": "s_2140",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8518,
+   "name": "b_2146",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8525,
+   "name": "b_214D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8528,
+   "name": "s_2150",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8574,
+   "name": "f_217E",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8575,
+   "name": "f_217F",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8576,
+   "name": "f_2180",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8577,
+   "name": "f_2181",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8654,
+   "name": "s_21CE",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8660,
+   "name": "b_21D4",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8694,
+   "name": "b_21F6",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8714,
+   "name": "b_220A",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8722,
+   "name": "b_2212",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8725,
+   "name": "b_2215",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8732,
+   "name": "b_221C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8736,
+   "name": "s_2220",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8774,
+   "name": "b_2246",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8791,
+   "name": "b_2257",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8824,
+   "name": "b_2278",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8839,
+   "name": "r_2287",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 8840,
+   "name": "b_2288",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8843,
+   "name": "s_228B",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8850,
+   "name": "r_2292",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 8851,
+   "name": "s_2293",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8853,
+   "name": "b_2295",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8878,
+   "name": "s_22AE",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 8937,
+   "name": "b_22E9",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8943,
+   "name": "b_22EF",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8947,
+   "name": "b_22F3",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 8991,
+   "name": "f_231F",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8995,
+   "name": "f_2323",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 8999,
+   "name": "s_2327",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 9025,
+   "name": "b_2341",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 9078,
+   "name": "b_2376",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 9094,
+   "name": "b_2386",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 9107,
+   "name": "r_2393",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 9108,
+   "name": "f_2394",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 9109,
+   "name": "f_2395",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 9152,
+   "name": "f_23C0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 9408,
+   "name": "f_24C0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 9728,
+   "name": "f_2600",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 9984,
+   "name": "f_2700",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 10240,
+   "name": "f_2800",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 10496,
+   "name": "s_2900",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 10500,
+   "name": "b_2904",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10528,
+   "name": "a_2920",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 10529,
+   "name": "a_2921",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 10530,
+   "name": "b_2922",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10535,
+   "name": "f_2927",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 10555,
+   "name": "f_293B",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 10575,
+   "name": "b_294F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10588,
+   "name": "a_295C",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 10589,
+   "name": "a_295D",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 10593,
+   "name": "f_2961",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 10613,
+   "name": "f_2975",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 10833,
+   "name": "b_2A51",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10859,
+   "name": "b_2A6B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10875,
+   "name": "b_2A7B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10910,
+   "name": "b_2A9E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10919,
+   "name": "b_2AA7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10943,
+   "name": "b_2ABF",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 10959,
+   "name": "b_2ACF",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12187,
+   "name": "a_2F9B",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 12188,
+   "name": "a_2F9C",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 12189,
+   "name": "f_2F9D",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 12198,
+   "name": "f_2FA6",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 12207,
+   "name": "j_2FAF",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 12236,
+   "name": "b_2FCC",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12266,
+   "name": "b_2FEA",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12281,
+   "name": "b_2FF9",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12333,
+   "name": "b_302D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12347,
+   "name": "b_303B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12372,
+   "name": "b_3054",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12387,
+   "name": "b_3063",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12439,
+   "name": "b_3097",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 12569,
+   "name": "b_3119",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14044,
+   "name": "s_36DC",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 14063,
+   "name": "f_36EF",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 14071,
+   "name": "f_36F7",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 14079,
+   "name": "j_36FF",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 14098,
+   "name": "r_3712",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 14099,
+   "name": "j_3713",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 14120,
+   "name": "r_3728",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 14121,
+   "name": "j_3729",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 14163,
+   "name": "b_3753",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14174,
+   "name": "b_375E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14185,
+   "name": "j_3769",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 14232,
+   "name": "b_3798",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14243,
+   "name": "b_37A3",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14254,
+   "name": "j_37AE",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 14283,
+   "name": "r_37CB",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 14284,
+   "name": "j_37CC",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 14404,
+   "name": "b_3844",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14410,
+   "name": "r_384A",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 14411,
+   "name": "b_384B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14422,
+   "name": "f_3856",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 14426,
+   "name": "f_385A",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 14430,
+   "name": "f_385E",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 14434,
+   "name": "j_3862",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 14454,
+   "name": "r_3876",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 14455,
+   "name": "j_3877",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 14504,
+   "name": "b_38A8",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14517,
+   "name": "r_38B5",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 14518,
+   "name": "b_38B6",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14573,
+   "name": "b_38ED",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14599,
+   "name": "b_3907",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14603,
+   "name": "f_390B",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 14616,
+   "name": "b_3918",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14625,
+   "name": "b_3921",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14633,
+   "name": "b_3929",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14642,
+   "name": "b_3932",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14651,
+   "name": "b_393B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14664,
+   "name": "b_3948",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14672,
+   "name": "b_3950",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14679,
+   "name": "b_3957",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14687,
+   "name": "b_395F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14703,
+   "name": "b_396F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14712,
+   "name": "b_3978",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14720,
+   "name": "b_3980",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14729,
+   "name": "b_3989",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14753,
+   "name": "b_39A1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14764,
+   "name": "r_39AC",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 14765,
+   "name": "b_39AD",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14784,
+   "name": "b_39C0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14795,
+   "name": "r_39CB",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 14805,
+   "name": "b_39D5",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14814,
+   "name": "b_39DE",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14823,
+   "name": "b_39E7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14837,
+   "name": "b_39F5",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14845,
+   "name": "b_39FD",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14873,
+   "name": "b_3A19",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14889,
+   "name": "b_3A29",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14898,
+   "name": "b_3A32",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14914,
+   "name": "b_3A42",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14923,
+   "name": "f_3A4B",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 14952,
+   "name": "b_3A68",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14974,
+   "name": "b_3A7E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14990,
+   "name": "b_3A8E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 14998,
+   "name": "b_3A96",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15007,
+   "name": "j_3A9F",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 15019,
+   "name": "b_3AAB",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15028,
+   "name": "b_3AB4",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15037,
+   "name": "b_3ABD",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15045,
+   "name": "b_3AC5",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15085,
+   "name": "b_3AED",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15088,
+   "name": "b_3AF0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15119,
+   "name": "b_3B0F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15135,
+   "name": "b_3B1F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15147,
+   "name": "b_3B2B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15163,
+   "name": "b_3B3B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15175,
+   "name": "f_3B47",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 15216,
+   "name": "j_3B70",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 15225,
+   "name": "b_3B79",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15234,
+   "name": "b_3B82",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15243,
+   "name": "b_3B8B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15251,
+   "name": "b_3B93",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15264,
+   "name": "b_3BA0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15275,
+   "name": "b_3BAB",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15286,
+   "name": "b_3BB6",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15289,
+   "name": "b_3BB9",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15300,
+   "name": "b_3BC4",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15311,
+   "name": "j_3BCF",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 15360,
+   "name": "a_3C00",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 15361,
+   "name": "a_3C01",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 15362,
+   "name": "a_3C02",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 15363,
+   "name": "s_3C03",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15379,
+   "name": "b_3C13",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15399,
+   "name": "b_3C27",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15408,
+   "name": "b_3C30",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15418,
+   "name": "b_3C3A",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15431,
+   "name": "a_3C47",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 15432,
+   "name": "a_3C48",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 15433,
+   "name": "b_3C49",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15486,
+   "name": "r_3C7E",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 15487,
+   "name": "f_3C7F",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 15501,
+   "name": "f_3C8D",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 15515,
+   "name": "f_3C9B",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 15536,
+   "name": "s_3CB0",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15552,
+   "name": "b_3CC0",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15559,
+   "name": "b_3CC7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15566,
+   "name": "b_3CCE",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15573,
+   "name": "b_3CD5",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15580,
+   "name": "r_3CDC",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 15581,
+   "name": "s_3CDD",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15596,
+   "name": "r_3CEC",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 15597,
+   "name": "s_3CED",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15607,
+   "name": "b_3CF7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15611,
+   "name": "s_3CFB",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15623,
+   "name": "b_3D07",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15627,
+   "name": "s_3D0B",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15637,
+   "name": "b_3D15",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15641,
+   "name": "counter_up",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 15646,
+   "name": "counter_down",
+   "type": "UserDefined",
+   "kind": "user"
+  },
+  {
+   "address": 15649,
+   "name": "s_3D21",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15786,
+   "name": "s_3DAA",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15788,
+   "name": "b_3DAC",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15800,
+   "name": "s_3DB8",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15813,
+   "name": "b_3DC5",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15849,
+   "name": "b_3DE9",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15851,
+   "name": "b_3DEB",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15938,
+   "name": "s_3E42",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 15959,
+   "name": "b_3E57",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15965,
+   "name": "b_3E5D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15973,
+   "name": "b_3E65",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15979,
+   "name": "b_3E6B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15992,
+   "name": "b_3E78",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 15999,
+   "name": "b_3E7F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 16005,
+   "name": "f_3E85",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 16070,
+   "name": "a_3EC6",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 16071,
+   "name": "f_3EC7",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 16110,
+   "name": "f_3EEE",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 16143,
+   "name": "f_3F0F",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 16145,
+   "name": "f_3F11",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 16151,
+   "name": "f_3F17",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 16155,
+   "name": "s_3F1B",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 16162,
+   "name": "b_3F22",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 16173,
+   "name": "b_3F2D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 16182,
+   "name": "b_3F36",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 16203,
+   "name": "b_3F4B",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 16225,
+   "name": "b_3F61",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 16236,
+   "name": "r_3F6C",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 16384,
+   "name": "f_4000",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 16640,
+   "name": "f_4100",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 16896,
+   "name": "f_4200",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 17128,
+   "name": "f_42E8",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 17304,
+   "name": "f_4398",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 17344,
+   "name": "f_43C0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 17400,
+   "name": "f_43F8",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 32576,
+   "name": "s_7F40",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 32577,
+   "name": "b_7F41",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 32588,
+   "name": "b_7F4C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 32598,
+   "name": "b_7F56",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 32665,
+   "name": "b_7F99",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 32680,
+   "name": "s_7FA8",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 32690,
+   "name": "b_7FB2",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 32694,
+   "name": "b_7FB6",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49152,
+   "name": "s_C000",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 49162,
+   "name": "b_C00A",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49169,
+   "name": "b_C011",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49174,
+   "name": "b_C016",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49348,
+   "name": "f_C0C4",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49349,
+   "name": "a_C0C5",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49350,
+   "name": "a_C0C6",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49351,
+   "name": "a_C0C7",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49352,
+   "name": "a_C0C8",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49353,
+   "name": "a_C0C9",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49354,
+   "name": "f_C0CA",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49355,
+   "name": "f_C0CB",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49356,
+   "name": "f_C0CC",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49357,
+   "name": "f_C0CD",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49358,
+   "name": "f_C0CE",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49359,
+   "name": "f_C0CF",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49360,
+   "name": "f_C0D0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49361,
+   "name": "f_C0D1",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49362,
+   "name": "f_C0D2",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49363,
+   "name": "a_C0D3",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49364,
+   "name": "f_C0D4",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49365,
+   "name": "f_C0D5",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49366,
+   "name": "a_C0D6",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49367,
+   "name": "a_C0D7",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49368,
+   "name": "a_C0D8",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49369,
+   "name": "a_C0D9",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49370,
+   "name": "a_C0DA",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49371,
+   "name": "a_C0DB",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49372,
+   "name": "a_C0DC",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49373,
+   "name": "f_C0DD",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49374,
+   "name": "f_C0DE",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49375,
+   "name": "f_C0DF",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49376,
+   "name": "a_C0E0",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49377,
+   "name": "f_C0E1",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49378,
+   "name": "f_C0E2",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49379,
+   "name": "f_C0E3",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49380,
+   "name": "a_C0E4",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49381,
+   "name": "f_C0E5",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49382,
+   "name": "a_C0E6",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49383,
+   "name": "f_C0E7",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49384,
+   "name": "a_C0E8",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49385,
+   "name": "a_C0E9",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49386,
+   "name": "a_C0EA",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49387,
+   "name": "a_C0EB",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49388,
+   "name": "a_C0EC",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49398,
+   "name": "a_C0F6",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49401,
+   "name": "a_C0F9",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49402,
+   "name": "a_C0FA",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49403,
+   "name": "a_C0FB",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49404,
+   "name": "a_C0FC",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49405,
+   "name": "a_C0FD",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49406,
+   "name": "a_C0FE",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49407,
+   "name": "a_C0FF",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49411,
+   "name": "a_C103",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49415,
+   "name": "a_C107",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49417,
+   "name": "a_C109",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49418,
+   "name": "f_C10A",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49419,
+   "name": "a_C10B",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49420,
+   "name": "a_C10C",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49421,
+   "name": "a_C10D",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49422,
+   "name": "a_C10E",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49423,
+   "name": "a_C10F",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49433,
+   "name": "a_C119",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49436,
+   "name": "a_C11C",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49437,
+   "name": "a_C11D",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49438,
+   "name": "a_C11E",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49439,
+   "name": "a_C11F",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49440,
+   "name": "a_C120",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49441,
+   "name": "a_C121",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49442,
+   "name": "a_C122",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49446,
+   "name": "a_C126",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49450,
+   "name": "a_C12A",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49452,
+   "name": "a_C12C",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49453,
+   "name": "music_play_flag",
+   "type": "AbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 49454,
+   "name": "sound_effect_flag",
+   "type": "AbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 49455,
+   "name": "a_C12F",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49456,
+   "name": "a_C130",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49457,
+   "name": "a_C131",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49458,
+   "name": "a_C132",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49459,
+   "name": "a_C133",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49460,
+   "name": "a_C134",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49461,
+   "name": "music_tick",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 49479,
+   "name": "b_C147",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49485,
+   "name": "b_C14D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49491,
+   "name": "r_C153",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 49492,
+   "name": "music_sequencer",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 49518,
+   "name": "a_C16E",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 49522,
+   "name": "b_C172",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49592,
+   "name": "b_C1B8",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49596,
+   "name": "b_C1BC",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49651,
+   "name": "b_C1F3",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49655,
+   "name": "b_C1F7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49710,
+   "name": "b_C22E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49714,
+   "name": "b_C232",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49721,
+   "name": "s_C239",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 49729,
+   "name": "s_C241",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 49733,
+   "name": "b_C245",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49748,
+   "name": "music_note_timer",
+   "type": "AbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 49749,
+   "name": "music_tempo",
+   "type": "AbsoluteAddress",
+   "kind": "user"
+  },
+  {
+   "address": 49750,
+   "name": "f_C256",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49751,
+   "name": "f_C257",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 49842,
+   "name": "b_C2B2",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49875,
+   "name": "b_C2D3",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 49905,
+   "name": "b_C2F1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50000,
+   "name": "b_C350",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50020,
+   "name": "b_C364",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50141,
+   "name": "j_C3DD",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 50151,
+   "name": "music_step",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 50171,
+   "name": "j_C3FB",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 50182,
+   "name": "b_C406",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50194,
+   "name": "j_C412",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 50211,
+   "name": "b_C423",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50226,
+   "name": "b_C432",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50229,
+   "name": "r_C435",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 50230,
+   "name": "b_C436",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50272,
+   "name": "b_C460",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50279,
+   "name": "b_C467",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50303,
+   "name": "b_C47F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50306,
+   "name": "b_C482",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50321,
+   "name": "a_C491",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 50322,
+   "name": "a_C492",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 50323,
+   "name": "s_C493",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 50353,
+   "name": "b_C4B1",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50362,
+   "name": "a_C4BA",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 50410,
+   "name": "b_C4EA",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50438,
+   "name": "b_C506",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50461,
+   "name": "b_C51D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50464,
+   "name": "j_C520",
+   "type": "Jump",
+   "kind": "auto"
+  },
+  {
+   "address": 50477,
+   "name": "b_C52D",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50485,
+   "name": "b_C535",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50496,
+   "name": "b_C540",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50511,
+   "name": "b_C54F",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50572,
+   "name": "b_C58C",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50606,
+   "name": "b_C5AE",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50643,
+   "name": "b_C5D3",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50671,
+   "name": "b_C5EF",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50697,
+   "name": "b_C609",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 50708,
+   "name": "a_C614",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 50733,
+   "name": "f_C62D",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50734,
+   "name": "f_C62E",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50899,
+   "name": "f_C6D3",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50915,
+   "name": "f_C6E3",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50976,
+   "name": "f_C720",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50977,
+   "name": "f_C721",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50978,
+   "name": "f_C722",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50979,
+   "name": "f_C723",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50980,
+   "name": "f_C724",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50981,
+   "name": "f_C725",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 50982,
+   "name": "f_C726",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 51832,
+   "name": "s_CA78",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 51861,
+   "name": "b_CA95",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 51862,
+   "name": "a_CA96",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 51863,
+   "name": "a_CA97",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 51982,
+   "name": "b_CB0E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 52005,
+   "name": "r_CB25",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 52006,
+   "name": "sound_effect_tick",
+   "type": "Subroutine",
+   "kind": "user"
+  },
+  {
+   "address": 52035,
+   "name": "b_CB43",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 52064,
+   "name": "b_CB60",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 52088,
+   "name": "b_CB78",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 52126,
+   "name": "b_CB9E",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 52151,
+   "name": "b_CBB7",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 52186,
+   "name": "b_CBDA",
+   "type": "Branch",
+   "kind": "auto"
+  },
+  {
+   "address": 52211,
+   "name": "r_CBF3",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 52212,
+   "name": "f_CBF4",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 52213,
+   "name": "a_CBF5",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52214,
+   "name": "a_CBF6",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52215,
+   "name": "a_CBF7",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52216,
+   "name": "a_CBF8",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52217,
+   "name": "a_CBF9",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52218,
+   "name": "a_CBFA",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52219,
+   "name": "a_CBFB",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52220,
+   "name": "a_CBFC",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52221,
+   "name": "a_CBFD",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52222,
+   "name": "a_CBFE",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52223,
+   "name": "a_CBFF",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52224,
+   "name": "a_CC00",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52225,
+   "name": "a_CC01",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52226,
+   "name": "a_CC02",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52227,
+   "name": "a_CC03",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52228,
+   "name": "a_CC04",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52229,
+   "name": "a_CC05",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52230,
+   "name": "a_CC06",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52231,
+   "name": "a_CC07",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52232,
+   "name": "a_CC08",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52233,
+   "name": "a_CC09",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52234,
+   "name": "a_CC0A",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52235,
+   "name": "a_CC0B",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52236,
+   "name": "a_CC0C",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52237,
+   "name": "s_CC0D",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 52262,
+   "name": "a_CC26",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52263,
+   "name": "a_CC27",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52264,
+   "name": "a_CC28",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52265,
+   "name": "a_CC29",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 52266,
+   "name": "f_CC2A",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 52267,
+   "name": "f_CC2B",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 52574,
+   "name": "f_CD5E",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 52992,
+   "name": "f_CF00",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 55296,
+   "name": "f_D800",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 55552,
+   "name": "f_D900",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 55752,
+   "name": "f_D9C8",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 55808,
+   "name": "f_DA00",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 55835,
+   "name": "a_DA1B",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 56040,
+   "name": "f_DAE8",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 56216,
+   "name": "f_DB98",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 56256,
+   "name": "f_DBC0",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 57344,
+   "name": "f_E000",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 57512,
+   "name": "f_E0A8",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 57668,
+   "name": "f_E144",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 57844,
+   "name": "f_E1F4",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 57855,
+   "name": "f_E1FF",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 57856,
+   "name": "f_E200",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 57927,
+   "name": "f_E247",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 58070,
+   "name": "f_E2D6",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 58213,
+   "name": "f_E365",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 58303,
+   "name": "r_E3BF",
+   "type": "Return",
+   "kind": "auto"
+  },
+  {
+   "address": 58356,
+   "name": "f_E3F4",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 58451,
+   "name": "s_E453",
+   "type": "Subroutine",
+   "kind": "auto"
+  },
+  {
+   "address": 58499,
+   "name": "f_E483",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 58515,
+   "name": "f_E493",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 58700,
+   "name": "f_E54C",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 58885,
+   "name": "f_E605",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 59070,
+   "name": "f_E6BE",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 59213,
+   "name": "f_E74D",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 59340,
+   "name": "f_E7CC",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 59452,
+   "name": "f_E83C",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 59564,
+   "name": "f_E8AC",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 59676,
+   "name": "f_E91C",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 59804,
+   "name": "f_E99C",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 60601,
+   "name": "f_ECB9",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 64931,
+   "name": "KERNAL_IOINITj",
+   "type": "Predefined",
+   "kind": "system"
+  },
+  {
+   "address": 64938,
+   "name": "a_FDAA",
+   "type": "AbsoluteAddress",
+   "kind": "auto"
+  },
+  {
+   "address": 64989,
+   "name": "f_FDDD",
+   "type": "Field",
+   "kind": "auto"
+  },
+  {
+   "address": 65466,
+   "name": "KERNAL_SETLFS",
+   "type": "Predefined",
+   "kind": "system"
+  },
+  {
+   "address": 65469,
+   "name": "KERNAL_SETNAM",
+   "type": "Predefined",
+   "kind": "system"
+  },
+  {
+   "address": 65496,
+   "name": "KERNAL_SAVE",
+   "type": "Predefined",
+   "kind": "system"
+  }
+ ],
+ "comments": [
+  {
+   "address": 18,
+   "type": "line",
+   "text": "Which of the four raster bands the interrupt is serving, 0 to 3."
+  },
+  {
+   "address": 19,
+   "type": "line",
+   "text": "Current controls: joystick bits plus the key bits read at $199F."
+  },
+  {
+   "address": 45,
+   "type": "line",
+   "text": "The $13 of the previous pass, for detecting a fresh press."
+  },
+  {
+   "address": 47,
+   "type": "line",
+   "text": "Incremented once per frame by band 3."
+  },
+  {
+   "address": 48,
+   "type": "line",
+   "text": "Non-zero asks band 3 to hide every sprite."
+  },
+  {
+   "address": 85,
+   "type": "line",
+   "text": "Value the panel animation adds $11 to each time it runs."
+  },
+  {
+   "address": 5481,
+   "type": "line",
+   "text": "Hardware IRQ entry. Saves A, X and Y, then dispatches through the table at $1590/$1594 on the band counter in $12, so the screen is rewritten in four slices on four raster lines."
+  },
+  {
+   "address": 5484,
+   "type": "line",
+   "text": "the handler's register save runs from $1569; $0314 is untouched so the KERNAL's own IRQ is bypassed entirely"
+  },
+  {
+   "address": 5501,
+   "type": "line",
+   "text": "Ends a band: advances $12 modulo 4, acknowledges the VIC interrupt at $D019 and returns from the interrupt."
+  },
+  {
+   "address": 5520,
+   "type": "line",
+   "text": "Low bytes of the four band entry points, indexed by $12."
+  },
+  {
+   "address": 5524,
+   "type": "line",
+   "text": "High bytes of the four band entry points."
+  },
+  {
+   "address": 5528,
+   "type": "line",
+   "text": "Band 0: loads that band's eight sprites, then sets the next raster compare to line $5E."
+  },
+  {
+   "address": 5541,
+   "type": "line",
+   "text": "Band 1: loads sprites at table offset $22 and sets the raster compare to line $94."
+  },
+  {
+   "address": 5554,
+   "type": "line",
+   "text": "Band 2: loads sprites at table offset $44 and sets the raster compare to line $CA."
+  },
+  {
+   "address": 5567,
+   "type": "line",
+   "text": "Band 3: loads sprites at offset $66, clears the sprite tables when $30 is set, ticks the music, updates the panel and counts frames in $2F. This is the band that carries the game's own per-frame work."
+  },
+  {
+   "address": 5591,
+   "type": "line",
+   "text": "When $30 is set, zeroes each band's enable and MSB bytes and sets every sprite pointer byte to $7F, which hides the sprite."
+  },
+  {
+   "address": 6064,
+   "type": "line",
+   "text": "Copies one band of eight sprites from the tables at $062E, $0636, $063E and $0646 into $D000/$D001 (position), $D027 (colour) and $43F8 (sprite pointers), and sets $D015 and $D010 from the band. Four bands of eight is how more than eight sprites appear on screen."
+  },
+  {
+   "address": 6109,
+   "type": "line",
+   "text": "Sets up a screen operation through the block at $17F0 and jumps into $18F5."
+  },
+  {
+   "address": 6219,
+   "type": "line",
+   "text": "Screen codes of the top panel row: ROUND, then the FAIRY label at $1873, with the numbers written over the spaces."
+  },
+  {
+   "address": 6269,
+   "type": "line",
+   "text": "Draws the panel row from the template at $184B."
+  },
+  {
+   "address": 6530,
+   "type": "line",
+   "text": "Reads control port 2 at $DC00, keeps the five direction and fire bits in $13, then merges the keys $199F finds; $2D keeps the previous state for edge detection."
+  },
+  {
+   "address": 6559,
+   "type": "line",
+   "text": "Scans the keyboard rows in $19B7 with the column masks in $19BF and ORs the bits in $19C7 into $13, for the keys the joystick cannot send."
+  },
+  {
+   "address": 6609,
+   "type": "line",
+   "text": "Selects each keyboard row through $DC00 and reads $DC01 twice to debounce, returning the inverted column bits."
+  },
+  {
+   "address": 8179,
+   "type": "line",
+   "text": "Runs every fourth frame, writing the value of $55 into the panel cells around $43B2 after adding $11 to it."
+  },
+  {
+   "address": 49453,
+   "type": "line",
+   "text": "Non-zero while a tune is playing."
+  },
+  {
+   "address": 49454,
+   "type": "line",
+   "text": "Non-zero while a sound effect is playing."
+  },
+  {
+   "address": 49461,
+   "type": "line",
+   "text": "Called once per frame from band 3. Saves $F8/$F9, counts down the tempo byte at $C255, and runs the sequencer and the sound-effect player."
+  },
+  {
+   "address": 49492,
+   "type": "line",
+   "text": "Returns at once unless the play flag at $C12D is set; counts the note timer in $C254 and starts a new step through $C3E7."
+  },
+  {
+   "address": 49748,
+   "type": "line",
+   "text": "Frames left on the current note."
+  },
+  {
+   "address": 49749,
+   "type": "line",
+   "text": "Frames between sequencer calls."
+  },
+  {
+   "address": 50151,
+   "type": "line",
+   "text": "Note duration is $C254; entry point of one sequencer step."
+  },
+  {
+   "address": 52006,
+   "type": "line",
+   "text": "Runs the sound effect whose counter is at $CBF4, and returns at once when $C12E is clear."
+  }
+ ]
+}
