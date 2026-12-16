@@ -161,7 +161,12 @@ def image(gdir, snap=None):
         ram, known = bytearray(ram), bytearray(b"\x01" * 0x10000)
     else:
         ram, known = bytearray(0x10000), bytearray(0x10000)
-        for r in json.load(open(os.path.join(gdir, "listing.json")))["records"]:
+        path = os.path.join(gdir, "listing.json")
+        if not os.path.exists(path):
+            raise SystemExit(f"{path} does not exist yet: build it first with "
+                             f"python3 kit/scripts/listing.py {gdir} <snapshot>, "
+                             f"or give this command the snapshot as its argument")
+        for r in json.load(open(path))["records"]:
             for i, b in enumerate(r.get("b", [])):
                 ram[r["a"] + i] = b; known[r["a"] + i] = 1
     from symbols_export import regions

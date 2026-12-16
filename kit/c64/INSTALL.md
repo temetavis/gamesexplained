@@ -637,7 +637,15 @@ path, and to the check that names missing libraries, whenever that
 folder exists; nothing is installed on the system. On 6 October 2026,
 on Ubuntu 26.04.1, the v3.13.2 release run that way passed 57 of 57.
 `ldd tools/vice-mcp/bin/x64sc | grep "not found"` lists what another
-machine lacks. `verify-footprint` was clean with the release zip and with
+machine lacks. The v4.0.0 zip wants the same `libFLAC.so.12` and also
+`libportaudio.so.2` on Ubuntu 26.04, where `apt-get download
+libflac12t64` answers "Unable to locate package": take that `.deb` from
+the archive's pool instead
+(`http://archive.ubuntu.com/ubuntu/pool/main/f/flac/libflac12t64_1.4.3+ds-2.1ubuntu2_amd64.deb`)
+and `apt-get download libportaudio2` for the other, then `dpkg-deb -x`
+both into `tools/vice-libs`. With those two there and `DISPLAY` set,
+v4.0.0 ran its own check and passed every one of it, so no `xvfb-run` was
+needed. `verify-footprint` was clean with the release zip and with
 the source build. Its `SHA256SUMS` file checks every file but itself (it lists
 its own hash as that of an empty file).
 
