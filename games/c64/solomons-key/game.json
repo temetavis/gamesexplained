@@ -13,10 +13,22 @@
   "copy": "agent-draft",
   "steward": "",
   "credits": [
-    { "by": "Michitaka Tsuruta", "role": "design of the 1986 Tecmo original" },
-    { "by": "Probe Software Ltd.", "role": "Commodore 64 conversion" },
-    { "by": "David Whittaker", "role": "music" },
-    { "by": "U.S. Gold", "role": "publisher of the home computer versions" }
+    {
+      "by": "Michitaka Tsuruta",
+      "role": "design of the 1986 Tecmo original"
+    },
+    {
+      "by": "Probe Software Ltd.",
+      "role": "Commodore 64 conversion"
+    },
+    {
+      "by": "David Whittaker",
+      "role": "music"
+    },
+    {
+      "by": "U.S. Gold",
+      "role": "publisher of the home computer versions"
+    }
   ],
   "tools": {
     "emulator": "VICE with vice-mcp, release v4.0.0 (v4.0.0-linux-x86_64-gui.zip), 57 of 57 checks passed",
@@ -46,8 +58,8 @@
       "url": "https://www.c64-wiki.com/wiki/Solomon%27s_Key"
     },
     "manual": {
-      "title": "",
-      "url": ""
+      "title": "Solomon's Key - Commodore 64 Game - Lemon64",
+      "url": "https://www.lemon64.com/game/solomons-key"
     }
   }
 }

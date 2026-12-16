@@ -56,12 +56,17 @@ state. Everything else is open, and `features.md` lists it as such.
   the previous pass for edge detection.
 - Keys are scanned by `scan_keyboard` `$19D1`, which writes the row to
   `$DC00` and reads `$DC01` twice to debounce.
+- The instructions name the controls: the four arrow keys move, **SPACE
+  BAR** is fire, which knocks a block in or out, and **C=** fires a
+  fireball and, on the options screen, switches one player to two
+  (`reference/lemon64-instructions.png`).
 - Live, in the emulator: stick left and right move Dana; stick up and down
   move her between rows; fire changes the screen next to her. The stick
   bits are those of a standard C64 joystick on port 2.
 - The trainer's own menu says C= commits suicide in this version, which is
-  the key the original used for a fireball. This image therefore cannot
-  fire a fireball from its documented control.
+  the key the instructions give to the fireball. This image therefore
+  cannot fire a fireball from its documented control, and no routine that
+  creates a projectile has been found yet.
 
 ## Graphics
 
